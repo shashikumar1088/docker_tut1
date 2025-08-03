@@ -1,0 +1,28 @@
+
+# Node modules (you'll install fresh in container)
+node_modules
+npm-debug.log
+yarn-error.log
+
+# Build output
+dist
+build
+
+# Local environment files
+.env
+.env.*
+
+
+# Git and CI
+.git
+.gitignore
+.github
+
+# Docker files not needed in image
+docker-compose.yml
+Dockerfile*
+
+# Test files
+test
+coverage
+*.spec.ts
